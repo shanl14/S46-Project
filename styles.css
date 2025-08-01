@@ -1,0 +1,138 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  animation: fullBgChange 12s infinite;
+}
+
+
+@keyframes fullBgChange {
+  0%   { background-color: #f0f8ff; }
+  33%  { background-color: #e6ffe6; }
+  66%  { background-color: #fff0f5; }
+  100% { background-color: #f0f8ff; }
+}
+
+
+.header-container {
+  position: relative;
+}
+
+
+.nav-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px 0;
+  z-index: 1;
+}
+
+.nav-bar ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 40px;
+}
+
+.nav-bar li a {
+  color: #ffd700;
+  font-weight: bold;
+  font-size: 18px;
+  text-decoration: none;
+  padding: 6px 12px;
+  transition: background-color 0.3s, color 0.3s;
+  border-radius: 6px;
+}
+
+.nav-bar li a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+
+.header-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+.greeting-text {
+  text-align: center;
+  padding: 15px;
+  color: #000080;
+  font-size: 1.4em;
+  font-weight: bold;
+  animation: bgChange 5s infinite;
+}
+
+@keyframes bgChange {
+  0%   { background-color: #ffffcc; }
+  25%  { background-color: #cceeff; }
+  50%  { background-color: #ccffcc; }
+  75%  { background-color: #ffccff; }
+  100% { background-color: #ffffcc; }
+}
+
+@keyframes pulseText {
+    0% {
+   font-size: 1.4em;
+    }
+    50% {
+     font-size: 1.8em;
+    }
+}
+
+.greeting-text {
+    text-align: center;
+    padding: 15px;
+    color: #000080;
+    font-weight: bold;
+    animation: bgChange 5s infinite, pulseText 2s infinite;
+}
+
+
+.quiz-section {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.quiz-item {
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 15px;
+  padding: 15px;
+  margin: 10px;
+  max-width: 300px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.quiz-item img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.quiz-item p {
+  font-size: 0.95em;
+  margin: 10px 0;
+}
+
+.quiz-item button {
+  padding: 10px 15px;
+  font-size: 1em;
+  background-color: #008cba;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.quiz-item button:hover {
+  background-color: #005f6a;
+}
